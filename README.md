@@ -3,6 +3,8 @@
 Beat Clash is a browser-based AI-powered rap battle rhythm game.
 You enter a roast topic, an LLM generates lyrics + beat timing JSON, Tone.js runs the groove, and the game scores rhythm accuracy in real time.
 
+https://github.com/user-attachments/assets/141802cf-c8e5-41f3-9a62-c8a4eb7cdbe8
+
 ## Demo Concept
 
 - Input a topic, style, difficulty, and model provider (OpenAI, Featherless, Ollama)
@@ -207,7 +209,7 @@ This lets you run a full auto demo and inspect generated output without manual t
 2. Clone your fork:
 
 ```bash
-git clone https://github.com/<your-username>/beat-clash.git
+git clone https://github.com/harishkotra/beat-clash.git
 cd beat-clash
 ```
 
